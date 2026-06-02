@@ -1,0 +1,6 @@
+{
+  "name": "CraftKit",
+  "description": "An elegant artisan resume designer and comprehensive PDF utility workshop with interactive visual editing, splitting, merging, compressing, and watermarking capabilities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
